@@ -15,4 +15,5 @@ This article was useful for learning about and setting up nbextensions
 **Developing a Custom Template**
 
 Article #3: https://towardsdatascience.com/set-your-jupyter-notebook-up-right-with-this-extension-24921838a332
+
 Article #4: https://towardsdatascience.com/how-to-write-a-jupyter-notebook-extension-a63f9578a38c
