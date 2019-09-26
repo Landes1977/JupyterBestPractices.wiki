@@ -1,7 +1,9 @@
 Welcome to the JupyterBestPractices wiki!
 
-*Starting Point*
+**Starting Point**
+
 Article #1: https://towardsdatascience.com/jupyter-notebook-best-practices-f430a6ba8c69
+
 In this first article, the author walks through a laundry list of items for improving the use of Jupyter Notebook.  This was the launch point of this project.
 
 Article #2: https://littledatascientist.com/2019/01/20/jupter-convert-how-to-get-a-table-of-contents/
